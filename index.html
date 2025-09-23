@@ -4,11 +4,19 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <link rel="stylesheet" href="./dist/assets/index-8sQDGMB0.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Vite App</title>
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+    </style>
   </head>
-  <body class="min-h-screen w-full">
-    <header class="bg-black/50 lg:h-16 w-full">
+  <body class="min-h-screen w-full font-sans bg-black">
+    <header class="bg-gray-900 lg:h-16 w-full">
       <nav class="bg-black/50 text-white p-1">
         <div class="flex justify-between items-center lg:mx-10">
           <!-- Logo -->
@@ -25,20 +33,20 @@
 
           <!-- Desktop Menu -->
           <ul id="menu" class="hidden lg:flex space-x-6 font-medium">
-            <li><a href="#" class="hover:text-gray-400">Home</a></li>
-            <li><a href="#" class="hover:text-gray-400">About</a></li>
-            <li><a href="#" class="hover:text-gray-400">Projects</a></li>
-            <li><a href="#" class="hover:text-gray-400">Contact</a></li>
+            <li><a href="#" class="hover:text-gray-400 transition-colors">Home</a></li>
+            <li><a href="#" class="hover:text-gray-400 transition-colors">About</a></li>
+            <li><a href="#" class="hover:text-gray-400 transition-colors">Projects</a></li>
+            <li><a href="#" class="hover:text-gray-400 transition-colors">Contact</a></li>
           </ul>
         </div>
 
         <!-- Mobile Menu -->
         <div id="mobile-menu" class="hidden lg:hidden mt-4">
           <ul class="flex flex-col space-y-2">
-            <li><a href="#" class="hover:text-gray-400">Home</a></li>
-            <li><a href="#" class="hover:text-gray-400">About</a></li>
-            <li><a href="#" class="hover:text-gray-400">Projects</a></li>
-            <li><a href="#" class="hover:text-gray-400">Contact</a></li>
+            <li><a href="#" class="hover:text-gray-400 transition-colors">Home</a></li>
+            <li><a href="#" class="hover:text-gray-400 transition-colors">About</a></li>
+            <li><a href="#" class="hover:text-gray-400 transition-colors">Projects</a></li>
+            <li><a href="#" class="hover:text-gray-400 transition-colors">Contact</a></li>
           </ul>
         </div>
       </nav>
@@ -47,42 +55,42 @@
       <div class="grid grid-cols-12 row-auto md:w-[80%] h-full bg-[rgba(0,0,0,0.5)]">
         <!-- hero section -->
         <section class="col-span-12 row-start-1 row-end-2 2xl:h-[500px] lg:h-[300px] md:h-[200px] h-[200px] bg-transparent flex justify-center items-center flex-col" id="section-1-heading-h1">
-          <h1 class="xl:text-8xl font-extrabold md:text-6xl text-4xl" id="section-1-heading-1">Welcome to the Future</h1>
-          <h2 class="md:text-xl 2xl:text-4xl italic font-semibold 2xl:mt-5" id="section-1-heading-h2">The era of Advanced Developments</h2>
+          <h1 class="xl:text-8xl font-extrabold md:text-6xl text-4xl tracking-tight text-center" id="section-1-heading-1">Welcome to the Future</h1>
+          <h2 class="md:text-xl 2xl:text-4xl italic font-semibold 2xl:mt-5 text-center mt-2" id="section-1-heading-h2">The Era of Advanced Developments</h2>
         </section>
         <section class="col-span-12 row-start-2 row-end-4 h-[850px] sm:h-[800px] md:h-[850px] lg:h-[550px] xl:h-[700px] 2xl:h-[500px] w-full bg-transparent">
           <div class="grid h-full w-full grid-cols-12 grid-rows-auto ">
             <div class="col-span-12 lg:col-span-6 row-auto bg-gray-400 relative lg:order-2"><img src="./website-hosting-concept-with-bright-light.jpg" alt="cover-image-hosting-1" class="bg-cover no-repeat h-full w-full"><div class="absolute inset-0 bg-black/50">
-              <div class="flex flex-col px-4 ">
+              <div class="flex flex-col px-4 py-4">
                 <h1 class="text-2xl 2xl:text-4xl text-white text-center font-bold md:mt-3 mt-1 md:text-4xl">Technology Stack</h1>
               <hr class="bg-gray-100 md:mt-3 mt-1 mb-2 shadow-lg shadow-white md:mb-6">
-              <h2 class="text-white text-lg font-semibold 2xl:text-3xl underline md:text-3xl hidden sm:block">Technologies</h2>
+              <h2 class="text-white text-lg font-semibold 2xl:text-3xl underline md:text-3xl hidden sm:block mt-4">Technologies</h2>
               <ul class="text-white mt-1 md:mt-3 2xl:text-lg text-md md:text-lg xl:text-2xl xl:mt-4 flex gap-4 flex-wrap overflow-x-hidden lg:block">
-                <li class="inline font-semibold"><img src="./html5.png" alt="html5-logo" class="inline"> HTML5</li>
-                <li class="font-semibold"><img src="./css3.png" alt="css3-logo" class="inline"> CSS3</li>
-                <li class="font-semibold"><img src="./bootstrap.png" alt="bootstrap-logo" class="inline"> Bootstrap</li>
-                <li class="font-semibold"><img src="./tailwind-css.png" alt="tailwind-logo" class="inline"> Tailwindcss</li>
-                <li class="font-semibold"><img src="./javascript.png" alt="javascript-logo" class="inline"> Javascript (ES6+)</li>
+                <li class="inline font-semibold"><img src="./html5.png" alt="html5-logo" class="inline mr-1 w-5 h-5"> HTML5</li>
+                <li class="font-semibold"><img src="./css3.png" alt="css3-logo" class="inline mr-1 w-5 h-5"> CSS3</li>
+                <li class="font-semibold"><img src="./bootstrap.png" alt="bootstrap-logo" class="inline mr-1 w-5 h-5"> Bootstrap</li>
+                <li class="font-semibold"><img src="./tailwind-css.png" alt="tailwind-logo" class="inline mr-1 w-5 h-5"> TailwindCSS</li>
+                <li class="font-semibold"><img src="./javascript.png" alt="javascript-logo" class="inline mr-1 w-5 h-5"> JavaScript (ES6+)</li>
               </ul>
-              <h2 class="text-white font-semibold text-lg md:mt-5 mt-2 2xl:text-3xl underline md:text-3xl hidden sm:block">Additionals</h2>
+              <h2 class="text-white font-semibold text-lg md:mt-5 mt-2 2xl:text-3xl underline md:text-3xl hidden sm:block sm:mt-4">Additionals</h2>
               <ul class="text-white mt-4 md:mt-3 2xl:text-lg text-md md:text-xl xl:text-2xl xl:mt-4 flex flex-wrap gap-4 lg:block">
-                <li class="font-semibold"><img src="./vite-js.png" alt="vite-logo" class="inline"> Vite</li>
-                <li class="font-semibold"><img src="./figma.png" alt="figma-logo" class="inline"> Figma</li>
-                <li class="font-semibold"><img src="./git.png" alt="git-logo" class="inline"> Git</li>
-                <li class="font-semibold"><img src="./github.png" alt="github-logo" class="inline"> Github</li>
+                <li class="font-semibold"><img src="./vite-js.png" alt="vite-logo" class="inline mr-1 w-5 h-5"> Vite</li>
+                <li class="font-semibold"><img src="./figma.png" alt="figma-logo" class="inline mr-1 w-5 h-5"> Figma</li>
+                <li class="font-semibold"><img src="./git.png" alt="git-logo" class="inline mr-1 w-5 h-5"> Git</li>
+                <li class="font-semibold"><img src="./github.png" alt="github-logo" class="inline mr-1 w-5 h-5"> GitHub</li>
               </ul>
               </div>
             </div></div>
           <div class="col-span-12 lg:col-span-6 row-auto bg-transparent lg:flex lg:flex-col lg:justify-around px-4 lg:order-1 flex justify-around flex-col p-0">
             <h1 class="text-white text-center lg:text-4xl font-bold mb-6 shadow-2xl shadow-green-200 p-2 md:text-4xl sm:text-3xl">Stack Overview</h1>
             <diV class="flex items-center"><progress max="100" value="100" class="w-[70%] sm:h-8 styled-progress h-6"></progress><p class="text-white font-bold inline text-center text-xl ml-2">HTML5</p></diV>
-            <div class="flex items-center sm:mt-4 mt-0"><progress max="100" value="70" class="w-[70%] sm:h-8 styled-progress h-6"></progress><p class="text-white text-xl font-bold ml-2">CSS3</p></div>
-            <div class="flex items-center sm:mt-4 mt-0"><progress max="100" value="80" class="w-[70%] sm:h-8 styled-progress h-6"></progress><p class="text-white text-xl font-bold ml-2">Bootstrap</p></div>
-            <div class="flex items-center sm:mt-4 mt-0"><progress max="100" value="100" class="w-[70%] sm:h-8 styled-progress h-6"></progress><p class="text-white text-xl font-bold ml-2">Tailwindcss</p></div>
-            <div class="flex items-center sm:mt-4 mt-0"><progress max="100" value="60" class="w-[70%] sm:h-8 styled-progress h-6"></progress><p class="text-white text-xl font-bold ml-2">Javascript</p></div>
-            <div class="flex items-center sm:mt-4 mt-0"><progress max="100" value="50" class="w-[70%] sm:h-8 styled-progress h-6"></progress><p class="text-white text-xl font-bold ml-2">vite</p></div>
-            <div class="flex items-center sm:mt-4 mt-0"><progress max="100" value="70" class="w-[70%] sm:h-8 styled-progress h-6"></progress><p class="text-white text-xl font-bold ml-2">Github</p></div>
-            <div class="flex items-center sm:mt-4 mt-0"><progress max="100" value="70" class="w-[70%] sm:h-8 styled-progress h-6"></progress><p class="text-white text-xl font-bold ml-2">Git</p></div>
+            <div class="flex items-center sm:mt-4 mt-2"><progress max="100" value="70" class="w-[70%] sm:h-8 styled-progress h-6"></progress><p class="text-white text-xl font-bold ml-2">CSS3</p></div>
+            <div class="flex items-center sm:mt-4 mt-2"><progress max="100" value="80" class="w-[70%] sm:h-8 styled-progress h-6"></progress><p class="text-white text-xl font-bold ml-2">Bootstrap</p></div>
+            <div class="flex items-center sm:mt-4 mt-2"><progress max="100" value="100" class="w-[70%] sm:h-8 styled-progress h-6"></progress><p class="text-white text-xl font-bold ml-2">TailwindCSS</p></div>
+            <div class="flex items-center sm:mt-4 mt-2"><progress max="100" value="60" class="w-[70%] sm:h-8 styled-progress h-6"></progress><p class="text-white text-xl font-bold ml-2">JavaScript</p></div>
+            <div class="flex items-center sm:mt-4 mt-2"><progress max="100" value="50" class="w-[70%] sm:h-8 styled-progress h-6"></progress><p class="text-white text-xl font-bold ml-2">Vite</p></div>
+            <div class="flex items-center sm:mt-4 mt-2"><progress max="100" value="70" class="w-[70%] sm:h-8 styled-progress h-6"></progress><p class="text-white text-xl font-bold ml-2">GitHub</p></div>
+            <div class="flex items-center sm:mt-4 mt-2"><progress max="100" value="70" class="w-[70%] sm:h-8 styled-progress h-6"></progress><p class="text-white text-xl font-bold ml-2">Git</p></div>
           </div>
           </div>
         </section>
@@ -96,7 +104,7 @@
           <div class="col-span-12 lg:col-span-6 row-auto bg-transparent">
             <div class="flex justify-center items-center p-4 flex-col xl:items-center h-full w-full">
               <h1 class="text-xl font-bold text-gray-100 sm:text-3xl 2xl:text-5xl xl:text-4xl">Web Hosting</h1>
-              <p class="text-gray-100 text-center mt-4 sm:w-[450px] sm:text-xl lg:w-[300px] 2xl:w-[450px] xl:text-lg">"Web hosting provides the space and resources needed to store and display websites online. It ensures the site is accessible worldwide, offering speed, security, and reliability."</p>
+              <p class="text-gray-100 text-center mt-4 sm:w-[450px] sm:text-lg lg:w-[300px] 2xl:w-[450px] xl:text-lg leading-relaxed">"Web hosting provides the space and resources needed to store and display websites online. It ensures the site is accessible worldwide, offering speed, security, and reliability."</p>
             </div>
           </div>
           </div>
@@ -119,7 +127,7 @@
                 flex justify-center items-center order-2 lg:order-1">
       <div class="flex flex-col justify-center items-center text-center px-4">
         <h1 class="text-white font-bold text-xl mt-4 2xl:text-5xl xl:text-4xl md:text-3xl">Web Development</h1>
-        <p class="text-gray-100 mt-2 sm:w-[550px] sm:text-md md:text-lg lg:w-[400px] 2xl:mt-6 xl:text-lg xl:mt-6">
+        <p class="text-gray-100 mt-2 sm:w-[550px] sm:text-md md:text-lg lg:w-[400px] 2xl:mt-6 xl:text-lg xl:mt-6 leading-relaxed">
           "Web development is the process of creating and maintaining websites. It involves designing, coding,
           and optimizing sites to be functional, responsive, and user-friendly. Strong web development brings
           ideas to life, ensuring a seamless experience for users."
@@ -135,7 +143,7 @@
             </div>
           <div class="col-span-12 lg:col-span-6 row-auto bg-transparent flex flex-col items-center justify-center">
             <h1 class="text-white text-xl sm:text-2xl md:text-3xl font-bold text-center xl:text-4xl">Content Management</h1>
-            <p class="text-center text-gray-100 sm:text-md sm:w-[500px] mt-4 p-2 lg:w-[400px] xl:text-lg">"A content Management System (CMS) allows to create, manage, and update websites content without any deep coding knowledge. It proovides user-friendly tools to organize pages , media, and posts efficiently. Popular CMS platforms make website managemnet faster and more flexible."</p>
+            <p class="text-center text-gray-100 sm:text-md sm:w-[500px] mt-4 p-2 lg:w-[400px] xl:text-lg leading-relaxed">"A Content Management System (CMS) allows you to create, manage, and update website content without deep coding knowledge. It provides user-friendly tools to organize pages, media, and posts efficiently. Popular CMS platforms make website management faster and more flexible."</p>
           </div>
           </div>
         </section>
@@ -146,7 +154,7 @@
             </div>
           <div class="col-span-12 lg:col-span-6 row-auto bg-transparent lg:order-1 flex flex-col items-center justify-center">
             <h1 class="text-white text-xl text-center font-bold md:text-3xl">Web UI & UX</h1>
-            <p class="text-white text-center mt-4 p-2 md:w-[500px] lg:w-[370px]">Web UI focuses on the visual element of website, like layout, colors, and typography, to create an appealing design. Web UX ensures smooth navigation and usuability for visitors. Together, they delivers a seamless, engaging, and user-friendly web experience.</p>
+            <p class="text-white text-center mt-4 p-2 md:w-[500px] lg:w-[370px] leading-relaxed">Web UI focuses on the visual elements of a website, like layout, colors, and typography, to create an appealing design. Web UX ensures smooth navigation and usability for visitors. Together, they deliver a seamless, engaging, and user-friendly web experience.</p>
           </div>
           </div>
         </section>
@@ -178,17 +186,17 @@
               <hr class="mt-2 mb-8 text-blue-200 border">
               <div class="flex flex-col">
                 <ul class="flex flex-col gap-1 lg:gap-4 text-sm md:text-xl md:gap-4">
-                  <li class="text-green-500 font-semibold">&check;<span class="text-white font-normal"> Completely Structured</span></li>
-                  <li class="text-green-500 font-semibold">&check;<span class="text-white font-normal"> full Responsive</span></li>
-                  <li class="text-green-500 font-semibold">&check;<span class="text-white"> within 2 days</span></li>
-                  <li class="text-green-500 font-semibold">&check;<span class="text-white font-normal"> Modification upto 7 days</span></li>
-                  <li class="text-green-500 font-semibold">&check;<span class="text-white font-normal"> Netlify + Github Hosting</span></li>
-                  <li class="text-green-500 font-semibold">&check;<span class="text-white font-normal"> Pure Tailwindcss lib</span></li>
-                  <li class="text-green-500 font-semibold">&check;<span class="text-white font-normal"> flexible everywhere</span></li>
-                  <li class="text-green-500 font-semibold">&check;<span class="text-white font-normal"> fully functional</span></li>
+                  <li class="text-green-500 font-semibold">&check;<span class="text-white font-normal ml-1">Completely Structured</span></li>
+                  <li class="text-green-500 font-semibold">&check;<span class="text-white font-normal ml-1">Fully Responsive</span></li>
+                  <li class="text-green-500 font-semibold">&check;<span class="text-white ml-1">Within 2 days</span></li>
+                  <li class="text-green-500 font-semibold">&check;<span class="text-white font-normal ml-1">Modification up to 7 days</span></li>
+                  <li class="text-green-500 font-semibold">&check;<span class="text-white font-normal ml-1">Netlify + GitHub Hosting</span></li>
+                  <li class="text-green-500 font-semibold">&check;<span class="text-white font-normal ml-1">Pure TailwindCSS Library</span></li>
+                  <li class="text-green-500 font-semibold">&check;<span class="text-white font-normal ml-1">Flexible Everywhere</span></li>
+                  <li class="text-green-500 font-semibold">&check;<span class="text-white font-normal ml-1">Fully Functional</span></li>
                 </ul>
             </div>
-             <button class=" mb-0 lg:mt-auto h-6 lg:h-10 lg:text-lg text-sm font-semibold text-white focus:opacity-80 hover:shadow-lg hover:shadow-gray-500 cursor-pointer hover:border hover:border-purple-400 rounded-4xl mt-5 md:h-10 md:text-lg md:mb-0 md:mt-auto" id="purchase-button-1"><a href="#">Get started</a></button>
+             <button class=" mb-0 lg:mt-auto h-6 lg:h-10 lg:text-lg text-sm font-semibold text-white focus:opacity-80 hover:shadow-lg hover:shadow-gray-500 cursor-pointer hover:border hover:border-purple-400 rounded-4xl mt-5 md:h-10 md:text-lg md:mb-0 md:mt-auto" id="purchase-button-1"><a href="#">Get Started</a></button>
               </div>
             <div class=" col-span-12 row-start-8 row-end-13 lg:col-span-6 lg:row-start-3 lg:row-end-13 bg-black/50 flex flex-col p-8">
               <h1 class="text-gray-100 lg:text-3xl lg:font-bold text-center shadow-md shadow-blue-300 p-4 md:text-3xl">Dynamic Web</h1>
@@ -196,17 +204,17 @@
               <hr class="mt-2 mb-8 text-blue-200 border">
               <div class="flex flex-col">
                 <ul class="flex flex-col gap-1 lg:gap-4 text-sm md:text-xl md:gap-4">
-                  <li class="text-green-500 font-semibold">&check;<span class="text-white font-normal"> Completely Structured</span></li>
-                  <li class="text-green-500 font-semibold">&check;<span class="text-white font-normal"> full Responsive</span></li>
-                  <li class="text-green-500 font-semibold">&check;<span class="text-white"> within 12 days</span></li>
-                  <li class="text-green-500 font-semibold">&check;<span class="text-white font-normal"> Modification upto 30 days</span></li>
-                  <li class="text-green-500 font-semibold">&check;<span class="text-white font-normal"> Netlify + Github + amazon Hosting</span></li>
-                  <li class="text-green-500 font-semibold">&check;<span class="text-white font-normal"> Pure Tailwindcss lib + Typscript</span></li>
-                  <li class="text-green-500 font-semibold">&check;<span class="text-white font-normal"> flexible everywhere</span></li>
-                  <li class="text-green-500 font-semibold">&check;<span class="text-white font-normal"> fully functional and Dynamic</span></li>
+                  <li class="text-green-500 font-semibold">&check;<span class="text-white font-normal ml-1">Completely Structured</span></li>
+                  <li class="text-green-500 font-semibold">&check;<span class="text-white font-normal ml-1">Fully Responsive</span></li>
+                  <li class="text-green-500 font-semibold">&check;<span class="text-white ml-1">Within 12 days</span></li>
+                  <li class="text-green-500 font-semibold">&check;<span class="text-white font-normal ml-1">Modification up to 30 days</span></li>
+                  <li class="text-green-500 font-semibold">&check;<span class="text-white font-normal ml-1">Netlify + GitHub + Amazon Hosting</span></li>
+                  <li class="text-green-500 font-semibold">&check;<span class="text-white font-normal ml-1">Pure TailwindCSS + TypeScript</span></li>
+                  <li class="text-green-500 font-semibold">&check;<span class="text-white font-normal ml-1">Flexible Everywhere</span></li>
+                  <li class="text-green-500 font-semibold">&check;<span class="text-white font-normal ml-1">Fully Functional and Dynamic</span></li>
                 </ul>
             </div>
-             <button class=" mb-0 lg:mt-auto mt-5 h-6 lg:h-10 lg:text-lg text-sm font-semibold text-white focus:opacity-80 hover:shadow-lg hover:shadow-gray-500 cursor-pointer hover:border hover:border-purple-400 rounded-4xl md:h-10 md:mb-0 md:mt-auto md:text-lg" id="purchase-button-1"><a href="#">Get started</a></button>
+             <button class=" mb-0 lg:mt-auto mt-5 h-6 lg:h-10 lg:text-lg text-sm font-semibold text-white focus:opacity-80 hover:shadow-lg hover:shadow-gray-500 cursor-pointer hover:border hover:border-purple-400 rounded-4xl md:h-10 md:mb-0 md:mt-auto md:text-lg" id="purchase-button-1"><a href="#">Get Started</a></button>
             </div>
           </div>
         </section>
@@ -216,7 +224,7 @@
     <!-- Title -->
     <div class="col-span-12 row-start-1 row-end-2 flex justify-center items-center px-4 py-6">
       <h1 class="text-lg md:text-2xl lg:text-3xl font-semibold text-gray-200 italic text-center">
-        Supercharge your website with powerful add-ons
+        Supercharge Your Website with Powerful Add-Ons
       </h1>
     </div>
 
@@ -226,7 +234,7 @@
       <div class="flex flex-col md:flex-row h-full justify-between px-4 md:px-6 py-4 gap-4">
         <div class="flex flex-col justify-center">
           <h1 class="text-lg md:text-xl lg:text-2xl font-semibold text-gray-200">Collaborators</h1>
-          <p class="text-gray-200 text-sm md:text-base lg:text-lg max-w-full md:max-w-[400px]">
+          <p class="text-gray-200 text-sm md:text-base lg:text-lg max-w-full md:max-w-[400px] leading-relaxed">
             Invite other business partners to choose specific projections with limited access
           </p>
         </div>
@@ -241,7 +249,7 @@
       <div class="flex flex-col md:flex-row h-full justify-between px-4 md:px-6 py-4 gap-4">
         <div class="flex flex-col justify-center">
           <h1 class="text-lg md:text-xl lg:text-2xl font-semibold text-gray-200">Animations</h1>
-          <p class="text-gray-200 text-sm md:text-base lg:text-lg max-w-full md:max-w-[400px]">
+          <p class="text-gray-200 text-sm md:text-base lg:text-lg max-w-full md:max-w-[400px] leading-relaxed">
             Add animations to your web pages to make them more interactive and engaging
           </p>
         </div>
@@ -260,7 +268,7 @@
           <h1 class="text-gray-200 text-lg md:text-xl lg:text-2xl font-semibold">
             Custom Graphics & Logo
           </h1>
-          <p class="text-gray-200 text-sm md:text-base lg:text-lg max-w-full md:max-w-[400px]">
+          <p class="text-gray-200 text-sm md:text-base lg:text-lg max-w-full md:max-w-[400px] leading-relaxed">
             Add custom graphics as backgrounds or shapes, and logos for branding or signature styling
           </p>
         </div>
@@ -277,7 +285,7 @@
           <h1 class="text-gray-200 text-lg md:text-xl lg:text-2xl font-semibold">
             Advanced SEO Setup
           </h1>
-          <p class="text-gray-200 text-sm md:text-base lg:text-lg max-w-full md:max-w-[400px]">
+          <p class="text-gray-200 text-sm md:text-base lg:text-lg max-w-full md:max-w-[400px] leading-relaxed">
             Build your website on advanced SEO structures to gain higher search engine visibility
           </p>
         </div>
@@ -296,7 +304,7 @@
     <h1 class="text-2xl md:text-3xl lg:text-4xl font-bold text-gray-200">
       What My Clients Say
     </h1>
-    <p class="text-gray-400 text-sm md:text-lg mt-2 max-w-2xl mx-auto">
+    <p class="text-gray-400 text-sm md:text-lg mt-2 max-w-2xl mx-auto leading-relaxed">
       Real feedback from clients I've worked with — building trust through results and excellence.
     </p>
   </div>
@@ -382,7 +390,7 @@
     <div class="flex flex-col items-start">
       <h1 class="font-semibold text-xl text-white">ABOUT</h1>
       <p class="mt-3 text-gray-400 text-sm leading-relaxed max-w-xs">
-        I’m a passionate frontend developer dedicated to creating seamless,
+        I'm a passionate frontend developer dedicated to creating seamless,
         responsive, and visually appealing web experiences.
         <span class="hidden xl:inline"> My focus is on clean code, performance, and user-centered design.</span>
       </p>

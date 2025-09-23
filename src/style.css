@@ -28,7 +28,7 @@ main {
   margin: 0;
   height: auto;
   min-height: 100%;
-  background: linear-gradient(125deg, #38424b, #603676, #000000) no-repeat;
+  background: linear-gradient(125deg, #000000, #000000, #000000) no-repeat;
   background-size: 200% 200%, cover;
   animation: gradientFlow 5s ease infinite;
   background-position: center;
